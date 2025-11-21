@@ -1,0 +1,25 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.Python
+.DS_Store
+*.egg-info/
+.env
+.venv
+
+# Streamlit and cache artifacts
+.streamlit/
+.mypy_cache/
+.pytest_cache/
+
+# Local data/output artifacts
+data/
+output_data/
+
+# VS/IDE
+.vscode/
+.idea/
+
